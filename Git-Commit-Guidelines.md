@@ -61,7 +61,7 @@ Must be one of the following:
 ```
 _**Will be viewed as:**_
 
-:bug: docs: Added application documentation #112
+:bug: fix: Added application documentation #112
 
 
 <br/>
