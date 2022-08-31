@@ -17,7 +17,7 @@ The commit contains a succinct description of the change: [Please don't forget t
    **Example:** `:art: style: Added styling to the submit button #10`
 
 ### Emoji Types
-They allow us to rapidly see what type of change are happening to the codebase. It allows us to rapidly see the type of changes being made to the codebase
+They allow us to rapidly see what type of change are happening to the codebase.
 
 Each emoji has a meaning depending on type: 
 
