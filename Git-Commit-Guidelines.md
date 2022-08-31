@@ -16,8 +16,8 @@ The commit contains a succinct description of the change: [Please don't forget t
 
    **Example:** `:art: style: Added styling to the submit button #10`
 
-### Emoji Types
-They allow us to rapidly see what type of change are happening to the codebase.
+### [Emoji Types](https://gitmoji.dev/) 
+They allow us to rapidly see what type of change are happening to the codebase. [Get the full list of emojis.](https://gitmoji.dev/)
 
 Each emoji has a meaning depending on type: 
 
@@ -33,9 +33,8 @@ Each emoji has a meaning depending on type:
 - :package:  means creation of a new package
 - :pencil: or :writing_hand: means documentation 
 
-The full emoji list can be found here [gitemoji.dev](https://gitmoji.dev/)
 
-### Commit Types
+### [Commit Types]((https://www.conventionalcommits.org/en/v1.0.0/))
 
 Must be one of the following:
 
@@ -50,8 +49,6 @@ Must be one of the following:
 * **chore**: Changes to the auxiliary tools such as release scripts
 * **build**: Changes to the dependencies, devDependencies, or build tooling
 * **ci**: Changes to our Continuous Integration configuration
-
-[Read Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 ##### Sample Commit messages 
 
