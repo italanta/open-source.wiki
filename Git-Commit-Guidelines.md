@@ -56,18 +56,20 @@ Must be one of the following:
 ##### Sample Commit messages 
 
 
-```markdown
-
+```
 :bug: fix(autocomplete): don't show the menu panel when readonly Fixes #11231
+```
+_**Will be viewed as:**_
 
 :bug: docs: Added application documentation #112
-```
 
-Incase you need to write a commit with contains more detailed information you can always write like the example below.
+
+<br/>
+In case you need to write a commit with contains more detailed information you can always write like the example below.
 
 ##### Sample Commit messages with body and footer
 
-```text
+```
 :rocket: feat(chips): trigger ng-change on chip addition/removal
 
 - add test of `ng-change` for `md-chips`
@@ -77,5 +79,16 @@ Incase you need to write a commit with contains more detailed information you ca
 
 Fixes #11161 Fixes #3857
 ```
+
+**_Will be viewed as:_**
+
+:rocket: feat(chips): trigger ng-change on chip addition/removal
+
+- add test of `ng-change` for `md-chips`
+- add docs regarding `ng-change` for `md-chips` and `md-contact-chips`
+- add demo for ng-change on `md-chips`
+- add demo for ng-change on `md-contact-chips`
+
+Fixes #11161 Fixes #3857
 
 <br/>
